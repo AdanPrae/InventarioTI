@@ -1,0 +1,152 @@
+
+--- FILE: d:/SistemasNuevos/InventarioTI/data\Hootsuite Abr 16, 2026 invoice.pdf ---
+Factura
+Fecha de la factura 04/16/2026
+Número de cuenta 26423844
+FUNDACION AMPARO FAM880510MV6 Número de la factura INV01851103
+CP. 01040 Corregidora #90, Col Campestre, Importe debido $0.00
+Alcaldía Alvaro Obregón
+sistemas@proyectoroberto.com.mx
+Detalles de facturación:
+Saldo arrastrado $ 0.00
+Professional Plan - Non Profit - Monthly $37.50
+Importe de la factura: $ 37.50
+Importe debido: $0.00
+Gracias por utilizar el panel de control de redes sociales de Hootsuite. Si tienes cualquier pregunta o inquietud relacionada con la
+facturación, consulta nuestras preguntas frecuentes sobre facturación o envía un ticket de asistencia. Mantente al día con las noticias y los
+consejos de Hootsuite siguiendo a @hootsuite o a @hootsuite_help
+Hootsuite Inc.
+Canada: GST # 842507 261 • Quebec: QST # 1221199690 • BC: # PST-1013-0924 • EU: VAT # EU372016096 • UK & Northern Ireland: #
+379-0616-70 • Australia: ARN # 3000 0902 8510
+Hootsuite Inc. 111 E 5th Ave, Vancouver, Canada V5T 4L1 Hootsuite es una marca comercial de Hootsuite Inc.
+Esta notificación de cuenta se te ha enviado porque eres usuario de Hootsuite
+Para actualizar tu suscripción por correo electrónico, visita nuestro centro de preferencias de correo electrónico. Ten en cuenta que
+seguirás recibiendo notificaciones sobre la cuenta independientemente de la configuración de preferencias.
+Ver nuestro aviso de privacidad
+
+--- FILE: d:/SistemasNuevos/InventarioTI/data\PayPal_ Detalles de la transacción.pdf ---
+27/4/26, 9:36 PayPal: Detalles de la transacción
+Apple Services LATAM LLC −$139.00
+12 de abril de 2026 . Pago automático
+Pagado con Información del vendedor
+Tarjeta de débito x- $139.00 Apple Services LATAM LLC
+1433 VISA 800-275-2273
+Verá “PAYPAL
+*ITUNESAPPST Id. del formato de pago
+APP” en el estado
+MSM92B3B91a0
+de cuenta de su
+tarjeta.
+Resumen del pedido
+Importe de la $139.00
+compra
+Id. de transacción
+65M658194441200
+3N
+Total
+$139.00
+¿Necesita ayuda?
+Si hay algún problema, asegúrese de comunicarse con el vendedor a
+través de PayPal antes del 9 de octubre de 2026. Puede reunir los
+requisitos para contar con la cobertura de la Protección al
+Comprador
+https://www.paypal.com/myaccount/activities/details/65M6581944412003N 1/1
+
+--- FILE: d:/SistemasNuevos/InventarioTI/data\RECIBO ANTRHOPIC ABRIL.pdf ---
+
+--- FILE: d:/SistemasNuevos/InventarioTI/data\_6377bc6c8fd2d2d5f12cd711-📄 ACTA DE BAJA DE EQUIPOS DE TECNOLOGÍA DE LA INFORMACIÓN-220426-224650.pdf ---
+📄 ACTA DE BAJA DE EQUIPOS DE TECNOLOGÍA DE LA INFORMACIÓN
+Organización: Proyecto Roberto
+N° de Acta: [ACT-TI-2026-00X]
+Fecha de emisión: [DD/MM/AAAA]
+Área responsable: [Ej. Departamento de TI / Administración / Logística]
+Elaborado por: [Nombre y Cargo]
+1. OBJETIVO
+Formalizar el proceso de retiro, desvinculación contable y disposición final de los equipos de tecnología
+de la información que ya no cumplen con los estándares operativos, de seguridad o lifecycle
+establecidos por la Fundación Proyecto Roberto.
+2. SOLICITANTE / RESPONSABLE DEL ÁREA
+Campo Información
+Nombre completo [Nombre y Apellido]
+Cargo [Cargo]
+Área/Departamento [Nombre del Área]
+Contacto (correo/tel.) [correo@proyectoroberto.org
+/ +54 9 XXX XXXX]
+3. RELACIÓN DE EQUIPOS A DAR DE BAJA
+N° Códig Tipo Marca N° de Ubica Usuari Fecha Estad
+o de de / Serie ción o/ de o
+Activo Equip Model Actual Área Adqui Físico
+o o Asign sición
+ado
+1 [Ej. [Lap [Del [SN1 [Ofi [Nom [DD/ [Ope
+TI- top] l 2345 cina bre] MM/A rati
+LAP- Lati 678] Cent AAA] vo /
+042] tude ral] Daña
+5420 do /
+] Obso
+leto
+]
+2 [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]
+3 [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]
+Agreg
+ar
+filas
+según
+necesi
+dad
+4. MOTIVO DE LA BAJA
+Marcar o especificar el/los motivo(s) aplicable(s):
+Obsolescencia tecnológica / Fin de vida útil
+Daño irreparable o costo de reparación mayor al valor residual
+Actualización de parque tecnológico
+Cambio de estándares de seguridad o compatibilidad
+Fin de contrato de leasing/alquiler
+Otro: [Especificar]
+Observaciones técnicas:
+[Describir brevemente el diagnóstico, informes de soporte, o evaluación que
+justifica la baja]
+5. GESTIÓN DE DATOS Y SEGURIDAD DE LA INFORMACIÓN
+Declaro bajo responsabilidad que se ha realizado el siguiente procedimiento de saneamiento de
+información:
+Borrado seguro certificado (estándar [NIST 800-88 / DoD 5220.22-M / Otro] )
+Destrucción física de medios de almacenamiento (discos duros, SSD, memorias)
+Equipos sin capacidad de almacenamiento o entregados sin medios originales
+Certificado de eliminación de datos adjunto (N° [ ] )
+Responsable de Seguridad/ TI: [Nombre y Firma]
+Fecha de saneamiento: [DD/MM/AAAA]
+6. DESTINO FINAL / MÉTODO DE DISPOSICIÓN
+Seleccionar una opción y completar datos:
+Reciclaje autorizado → Entregado a: [Nombre empresa gestora RAEE] , N° de
+remiso/certificado: [ ] , Fecha: [ ]
+Donación → Beneficiario: [Nombre/Institución] , Acta de donación N°: [ ] , Fecha: [ ]
+Venta / Subasta interna → Comprador/Adjudicatario: [ ] , Valor: [ ] , Factura/Recibo N°: [ ]
+Almacenamiento temporal → Ubicación: [ ] , Fecha límite de revisión: [ ]
+Otro: [Especificar]
+7. ACTUALIZACIÓN DE INVENTARIO Y CONTABILIDAD
+Se notificó al área de Inventarios/Activos Fijos para actualizar el registro.
+Se notificó a Contabilidad/Finanzas para realizar la baja patrimonial correspondiente.
+Licencias de software asociadas han sido desvinculadas o transferidas.
+8. DECLARACIÓN DE CONFORMIDAD Y FIRMAS
+Por medio de la presente, los abajo firmantes ratifican que los equipos detallados cumplen con los
+criterios de baja, que se han aplicado los protocolos de seguridad de datos y que la disposición final se
+realiza conforme a la normativa interna y ambiental vigente.
+Nombre y Cargo Firma Fecha
+Responsable de TI / _________________ [DD/MM/AAAA]
+Sistemas ___
+Jefe de Área _________________ [DD/MM/AAAA]
+Solicitante ___
+Responsable de _________________ [DD/MM/AAAA]
+Activos/Contabilidad ___
+Dirección/Administraci _________________ [DD/MM/AAAA]
+ón (si aplica) ___
+📎 ANEXOS (Adjuntar según corresponda)
+Fotogalería del estado de los equipos
+Informe técnico de diagnóstico
+Certificado de borrado/destrucción de datos
+Remiso/certificado de entrega a gestor RAEE o donatario
+Captura de actualización en sistema de inventario
+🔹 Control del Documento
+Versión: 1.0 | Última revisión: [DD/MM/AAAA] | Próxima revisión: [DD/MM/AAAA]
+Archivo digital almacenado en: [Ruta en servidor/cloud] | Copia física en: [Archivo
+TI/Admin]
+Contacto para consultas: [ti@proyectoroberto.org / +54 9 XXX XXXX]

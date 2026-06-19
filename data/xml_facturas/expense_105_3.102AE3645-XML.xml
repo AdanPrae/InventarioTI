@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<cfdi:Comprobante xsi:schemaLocation="http://www.sat.gob.mx/cfd/4 http://www.sat.gob.mx/sitio_internet/cfd/4/cfdv40.xsd" Version="4.0" Fecha="2026-03-05T14:27:04" Sello="R9iwYptAdPVGpshTiZNyppZcj21CbPMHdd0WQ35RxE0+IfGJ6s/XpNh2drbxKvSPK9f2C2yuoOiXM+tWQSPuckwL3pOikaYCi0L6Ldz4/WNUS22Nfku1YtMu1t87VdykaRb1QhppQsmPCnU9aB8FNGH+4EB36g+9OVAOrofvUtoXsTduWCelcIljGZAj2IW5JxpaxdxgJXBM7E9fqsyjv4m6hJrXeLyXlWnTUnV0OUEtJ0/rWk7pbAJKWc44+wVjbsfxz5abdtSJLFfzkEDFdkXxZ/V/XxoGnOfCqT1QYD/Se8EiAcBkjuJB1OPx9L/biRVXksnM9ccolc1QuAbwMg==" FormaPago="03" NoCertificado="00001000000516009046" Certificado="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" SubTotal="17241.38" Moneda="MXN" Total="16436.77" TipoDeComprobante="I" Exportacion="01" MetodoPago="PUE" LugarExpedicion="06870" xmlns:cfdi="http://www.sat.gob.mx/cfd/4" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <cfdi:Emisor Rfc="EIGA910802V5A" Nombre="JOSE ANGEL FRANCISCO ESPINOZA GALINDO" RegimenFiscal="612" />
+  <cfdi:Receptor Rfc="FAM880510MV6" Nombre="FUNDACION AMPARO" DomicilioFiscalReceptor="01040" RegimenFiscalReceptor="603" UsoCFDI="G03" />
+  <cfdi:Conceptos>
+    <cfdi:Concepto ClaveProdServ="80101500" Cantidad="1.00" ClaveUnidad="E48" Unidad="Unidad de servicio" Descripcion="ANTICIPO DEL 50% MIGRACIÓN DE VERSIÓN DE ODOO" ValorUnitario="17241.38" Importe="17241.380000" ObjetoImp="02">
+      <cfdi:Impuestos>
+        <cfdi:Traslados>
+          <cfdi:Traslado Base="17241.380000" Impuesto="002" TipoFactor="Tasa" TasaOCuota="0.160000" Importe="2758.620800" />
+        </cfdi:Traslados>
+        <cfdi:Retenciones>
+          <cfdi:Retencion Base="17241.380000" Impuesto="002" TipoFactor="Tasa" TasaOCuota="0.106667" Importe="1839.086280" />
+          <cfdi:Retencion Base="17241.380000" Impuesto="001" TipoFactor="Tasa" TasaOCuota="0.100000" Importe="1724.138000" />
+        </cfdi:Retenciones>
+      </cfdi:Impuestos>
+    </cfdi:Concepto>
+  </cfdi:Conceptos>
+  <cfdi:Impuestos TotalImpuestosTrasladados="2758.62" TotalImpuestosRetenidos="3563.23">
+    <cfdi:Retenciones>
+      <cfdi:Retencion Impuesto="002" Importe="1839.09" />
+      <cfdi:Retencion Impuesto="001" Importe="1724.14" />
+    </cfdi:Retenciones>
+    <cfdi:Traslados>
+      <cfdi:Traslado Base="17241.38" Impuesto="002" TipoFactor="Tasa" TasaOCuota="0.160000" Importe="2758.62" />
+    </cfdi:Traslados>
+  </cfdi:Impuestos>
+  <cfdi:Complemento>
+    <tfd:TimbreFiscalDigital xmlns:tfd="http://www.sat.gob.mx/TimbreFiscalDigital" xsi:schemaLocation="http://www.sat.gob.mx/TimbreFiscalDigital http://www.sat.gob.mx/sitio_internet/cfd/TimbreFiscalDigital/TimbreFiscalDigitalv11.xsd" Version="1.1" UUID="02AE3645-E8DA-444B-8A2F-04F447F3D7E1" FechaTimbrado="2026-03-05T14:27:43" RfcProvCertif="SAT970701NN3" SelloCFD="R9iwYptAdPVGpshTiZNyppZcj21CbPMHdd0WQ35RxE0+IfGJ6s/XpNh2drbxKvSPK9f2C2yuoOiXM+tWQSPuckwL3pOikaYCi0L6Ldz4/WNUS22Nfku1YtMu1t87VdykaRb1QhppQsmPCnU9aB8FNGH+4EB36g+9OVAOrofvUtoXsTduWCelcIljGZAj2IW5JxpaxdxgJXBM7E9fqsyjv4m6hJrXeLyXlWnTUnV0OUEtJ0/rWk7pbAJKWc44+wVjbsfxz5abdtSJLFfzkEDFdkXxZ/V/XxoGnOfCqT1QYD/Se8EiAcBkjuJB1OPx9L/biRVXksnM9ccolc1QuAbwMg==" NoCertificadoSAT="00001000000705250068" SelloSAT="aJBM1aT3XW2wPxjdWmEOZxZuRvjOci32U7ApAdQGKs2IgrwcOo2GdMpnM7/zVR/5412LswqA5tf1JFe8EYQmD94bh1MDm+w2h2tVdtGA9RmWK1XpsjP5/IT9l0gr72bG+/3P8H56hNPWjIulG2WUwr6duHvArugJhRdEXj7kvcWJkHhIQwfpK+rVVeNJrDaQVgrKEh+pGTpzlEmUbKa5y3vUolef7iyYWyeatrQ6CmEJcb3Ls5f784J96F6S8sTRzxyH4CJZIOFoYniIQYP9Folr5hTUDt8SnYrO+4GQyDXKwhH+bcZiFVbq0JflDoayjHicq05h7v6gyDX8fIusmA==" />
+  </cfdi:Complemento>
+</cfdi:Comprobante>

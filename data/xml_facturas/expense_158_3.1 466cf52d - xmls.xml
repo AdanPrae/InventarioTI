@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<cfdi:Comprobante xmlns:cfdi="http://www.sat.gob.mx/cfd/4" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sat.gob.mx/cfd/4 http://www.sat.gob.mx/sitio_internet/cfd/4/cfdv40.xsd" Version="4.0" Sello="Wq3EIlSC/h8gBtM+/DXVgKSIinF7zH/FZQAVX1BGbP0VniavQcTf2SMJGlBNGEUqspGyAzaRZpIdHisjf311RRBbgEzUxT1w8R15yHXqg0lI0Xip2XBv14rRdLjs+eMP6ouCkW/r87hJAsC1JyOzssXL+zxFsGb0lNgKLrzHy2zcDYDIq6fizimtzwd0mRnRV6KqyLYBW//Rlw9iXzdDZXJD/M4WlcyAy4TH/KorLIarhaIedcrn+J/o7iLOgJ3YA2juleNZyxvkcywc7GkI/HXWreEyUfyeyX6ohKBxttkErmXyhNa4mQqTw2u3TYQkZ0NjWBlSA1ZIi7P2uRWxxQ==" Fecha="2026-05-15T18:38:54" Folio="5177" Serie="INV/2026/05/" FormaPago="03" NoCertificado="00001000000717003857" Certificado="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" CondicionesDePago="Upon receipt" SubTotal="100320.00" Moneda="MXN" Total="116371.20" TipoDeComprobante="I" Exportacion="01" MetodoPago="PUE" LugarExpedicion="11520">
+  <cfdi:Emisor Rfc="OTE2003102G1" Nombre="ODOO TECHNOLOGIES" RegimenFiscal="601"/>
+  <cfdi:Receptor Rfc="FAM880510MV6" Nombre="FUNDACION AMPARO" DomicilioFiscalReceptor="01040" RegimenFiscalReceptor="603" UsoCFDI="G03"/>
+  <cfdi:Conceptos>
+    <cfdi:Concepto ClaveProdServ="81112500" Cantidad="20.000000" ClaveUnidad="ANN" Unidad="USERS" Descripcion="Plan personalizado Custom Plan 1 año 18/05/2026 hasta 17/05/2027" ValorUnitario="4080.000000" Importe="81600.000000" ObjetoImp="02">
+      <cfdi:Impuestos>
+        <cfdi:Traslados>
+          <cfdi:Traslado Base="81600.000000" Importe="13056.000000" Impuesto="002" TipoFactor="Tasa" TasaOCuota="0.160000"/>
+        </cfdi:Traslados>
+      </cfdi:Impuestos>
+    </cfdi:Concepto>
+    <cfdi:Concepto ClaveProdServ="81112105" Cantidad="30.000000" ClaveUnidad="E48" Unidad="PCE" Descripcion="GB de Odoo.sh Odoo.sh GB 1 año 18/05/2026 hasta 17/05/2027" ValorUnitario="48.000000" Importe="1440.000000" ObjetoImp="02">
+      <cfdi:Impuestos>
+        <cfdi:Traslados>
+          <cfdi:Traslado Base="1440.000000" Importe="230.400000" Impuesto="002" TipoFactor="Tasa" TasaOCuota="0.160000"/>
+        </cfdi:Traslados>
+      </cfdi:Impuestos>
+    </cfdi:Concepto>
+    <cfdi:Concepto ClaveProdServ="81112105" Cantidad="1.000000" ClaveUnidad="E48" Unidad="PCE" Descripcion="Ramificación de prueba de Odoo.sh Odoo.sh Staging Branch 1 año 18/05/2026 hasta 17/05/2027" ValorUnitario="3456.000000" Importe="3456.000000" ObjetoImp="02">
+      <cfdi:Impuestos>
+        <cfdi:Traslados>
+          <cfdi:Traslado Base="3456.000000" Importe="552.960000" Impuesto="002" TipoFactor="Tasa" TasaOCuota="0.160000"/>
+        </cfdi:Traslados>
+      </cfdi:Impuestos>
+    </cfdi:Concepto>
+    <cfdi:Concepto ClaveProdServ="81112105" Cantidad="1.000000" ClaveUnidad="E48" Unidad="PCE" Descripcion="Worker de Odoo.sh Odoo.sh Worker 1 año 18/05/2026 hasta 17/05/2027" ValorUnitario="13824.000000" Importe="13824.000000" ObjetoImp="02">
+      <cfdi:Impuestos>
+        <cfdi:Traslados>
+          <cfdi:Traslado Base="13824.000000" Importe="2211.840000" Impuesto="002" TipoFactor="Tasa" TasaOCuota="0.160000"/>
+        </cfdi:Traslados>
+      </cfdi:Impuestos>
+    </cfdi:Concepto>
+  </cfdi:Conceptos>
+  <cfdi:Impuestos TotalImpuestosTrasladados="16051.20">
+    <cfdi:Traslados>
+      <cfdi:Traslado Base="100320.00" Importe="16051.20" Impuesto="002" TipoFactor="Tasa" TasaOCuota="0.160000"/>
+    </cfdi:Traslados>
+  </cfdi:Impuestos>
+  <cfdi:Complemento>
+    <tfd:TimbreFiscalDigital xmlns:tfd="http://www.sat.gob.mx/TimbreFiscalDigital" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sat.gob.mx/TimbreFiscalDigital http://www.sat.gob.mx/sitio_internet/cfd/TimbreFiscalDigital/TimbreFiscalDigitalv11.xsd" Version="1.1" UUID="466cf52d-7ba8-4d56-9230-54def09900ef" FechaTimbrado="2026-05-15T18:38:55" RfcProvCertif="LSO1306189R5" SelloCFD="Wq3EIlSC/h8gBtM+/DXVgKSIinF7zH/FZQAVX1BGbP0VniavQcTf2SMJGlBNGEUqspGyAzaRZpIdHisjf311RRBbgEzUxT1w8R15yHXqg0lI0Xip2XBv14rRdLjs+eMP6ouCkW/r87hJAsC1JyOzssXL+zxFsGb0lNgKLrzHy2zcDYDIq6fizimtzwd0mRnRV6KqyLYBW//Rlw9iXzdDZXJD/M4WlcyAy4TH/KorLIarhaIedcrn+J/o7iLOgJ3YA2juleNZyxvkcywc7GkI/HXWreEyUfyeyX6ohKBxttkErmXyhNa4mQqTw2u3TYQkZ0NjWBlSA1ZIi7P2uRWxxQ==" NoCertificadoSAT="00001000000719545303" SelloSAT="gAOIhdtliZKShiHWj2ajPPKXby5zyNBIZPAbBH3UXZ4u9ahGGu8mVHC4rPgHhM9IOOub1jg4PlhHMRxwjBD5/tKgQMR3pJ1KB7/V7H6NrrtzLupsdwFz6G8nwf6kcDJG18bGrr1MtBv3JmID10SJn+CjlnPJUz4jR8Ayd1aIv5MJs3BQM+QmAgfST752JxPzYMJwhI2/ExlzKO/FxPne+8EQ9VJoJH/nsCh3RitmSNnpwjiYfl3/Ih0l0divbCVhSXBFDYDq6QMPPrHA2i1N3t41QJZ6I7h5FtpjFlvRmJCoJJrzzfAasrikQbHDm8tO1ZPaR8ueZY4Cb2i7x+Ih3w=="/>
+  </cfdi:Complemento>
+</cfdi:Comprobante>

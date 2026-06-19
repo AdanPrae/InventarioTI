@@ -1,0 +1,21 @@
+node_modules/
+dist/
+build/
+.env
+.env.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.venv/
+
+# Uploads y DB local
+uploads/
+*.sqlite3
+
+# OS
+.DS_Store
+Thumbs.db
